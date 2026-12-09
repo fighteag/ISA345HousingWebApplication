@@ -1,0 +1,13 @@
+RequestID,IssueDescription,DateReported,Priority,RequestStatus,DateCompleted,UnitID,StaffID
+701,Leaking kitchen faucet,2026-09-02,Medium,Completed,2026-09-04,301,503
+702,Broken bedroom lock,2026-10-15,High,In Progress,,301,505
+703,Heating system not working,2026-11-10,High,Open,,301,
+704,Clogged bathroom drain,2026-09-08,Medium,Completed,2026-09-09,302,509
+705,Refrigerator not cooling,2026-10-20,High,In Progress,,303,503
+706,Broken window screen,2026-11-01,Low,Open,,304,
+707,Air conditioning failure,2026-09-12,High,Completed,2026-09-14,305,505
+708,Dishwasher leaking,2026-11-05,Medium,In Progress,,305,509
+709,Bathroom light not working,2026-09-18,Low,Completed,2026-09-19,306,503
+710,Water heater malfunction,2026-11-12,High,Open,,307,
+711,Loose cabinet door,2026-10-02,Low,Completed,2026-10-03,308,505
+712,Toilet not flushing,2026-11-14,High,In Progress,,309,509
