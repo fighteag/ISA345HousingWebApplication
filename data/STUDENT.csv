@@ -1,0 +1,13 @@
+StudentID,StudentFirstName,StudentLastName,Email,PhoneNumber,GraduationYear
+101,Emma,Johnson,emma.johnson101@example.com,513-555-0101,2027
+102,Olivia,Smith,olivia.smith102@example.com,513-555-0102,2027
+103,Ava,Williams,ava.williams103@example.com,513-555-0103,2028
+104,Sophia,Brown,sophia.brown104@example.com,513-555-0104,2027
+105,Isabella,Davis,isabella.davis105@example.com,513-555-0105,2029
+106,Mia,Miller,mia.miller106@example.com,513-555-0106,2028
+107,Charlotte,Wilson,charlotte.wilson107@example.com,513-555-0107,2027
+108,Amelia,Moore,amelia.moore108@example.com,513-555-0108,2029
+109,Harper,Taylor,harper.taylor109@example.com,513-555-0109,2028
+110,Evelyn,Anderson,evelyn.anderson110@example.com,513-555-0110,2027
+111,Abigail,Thomas,abigail.thomas111@example.com,513-555-0111,2028
+112,Ella,Jackson,ella.jackson112@example.com,513-555-0112,2029
